@@ -1,0 +1,8 @@
+torch
+transformers
+datasets
+evaluate
+librosa
+soundfile
+tqdm
+pandas
